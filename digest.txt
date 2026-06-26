@@ -1,0 +1,88 @@
+Directory structure:
+└── upsc-college-mcq-platform/
+    ├── README.md
+    ├── backend/
+    │   ├── package.json
+    │   └── server.js
+    └── frontend/
+        ├── package.json
+        └── src/
+            ├── App.js
+            └── index.js
+
+================================================
+FILE: README.md
+================================================
+UPSC & College Students MCQ Website
+
+
+
+================================================
+FILE: backend/package.json
+================================================
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mongoose": "^9.7.2"
+  }
+}
+
+
+
+================================================
+FILE: backend/server.js
+================================================
+[Empty file]
+
+
+================================================
+FILE: frontend/package.json
+================================================
+{
+  "name": "frontend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "axios": "^1.18.1",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "react-router-dom": "^7.18.0",
+    "react-scripts": "^5.0.1"
+  }
+}
+
+
+
+================================================
+FILE: frontend/src/App.js
+================================================
+[Empty file]
+
+
+================================================
+FILE: frontend/src/index.js
+================================================
+[Empty file]
+
